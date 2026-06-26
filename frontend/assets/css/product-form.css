@@ -1,0 +1,33 @@
+textarea {
+  min-height: 120px;
+
+  resize: none;
+}
+
+.card {
+  max-width: 500px;
+}
+
+select {
+  appearance: none;
+
+  background: white;
+}
+.voltar{
+    width:140px;
+    height:140px;
+    object-fit:contain;
+    display:block;
+}
+header nav {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+header nav a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    font-size:large;
+}

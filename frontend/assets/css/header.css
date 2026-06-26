@@ -1,0 +1,21 @@
+header{
+    background:#e5b63f;
+    height:100px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 20px;
+}
+
+.logo{
+    width:80px;
+    height:auto;
+}
+
+.voltar{
+    width:40px;
+    height:40px;
+    object-fit:contain;
+}

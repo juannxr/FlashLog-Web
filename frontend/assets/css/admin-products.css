@@ -1,0 +1,139 @@
+body{
+     margin:0;
+    background:#efefef;
+}
+.table-container{
+    max-width:1200px;
+
+    margin:0 auto 40px;
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+table {
+  width: 100%;
+
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 15px;
+
+  border-bottom: 1px solid #ddd;
+
+  text-align: left;
+}
+
+th{
+    background:#e5b63f;
+    color:black;
+    font-size:18px;
+}
+td img{
+    width:80px;
+    height:80px;
+
+    object-fit:contain;
+}
+
+.edit-btn {
+  background: #3483fa;
+
+  color: white;
+
+  border: none;
+
+  padding: 8px 12px;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: #ff4d4f;
+
+  color: white;
+
+  border: none;
+
+  padding: 8px 12px;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+  margin-left: 5px;
+}
+
+.new-btn {
+  background: #3483fa;
+
+  color: white;
+
+  padding: 10px 15px;
+
+  border-radius: 6px;
+
+  text-decoration: none;
+}
+.voltar{
+    width:140px;
+    height:140px;
+    object-fit:contain;
+    display:block;
+}
+.titulo{
+    text-align:center;
+    margin:40px 0 20px;
+}
+
+.titulo h1{
+    font-size:42px;
+    font-family:Arial, sans-serif;
+}
+
+.new-btn{
+    display:block;
+    width:250px;
+
+    margin:0 auto 30px;
+
+    padding:15px;
+
+    background:#e5b63f;
+    color:black;
+
+    text-align:center;
+    text-decoration:none;
+
+    font-weight:bold;
+    font-size:20px;
+
+    border-radius:10px;
+
+    transition:.3s;
+}
+
+.new-btn:hover{
+    transform:translateY(-2px);
+}
+.edit-btn,
+.delete-btn{
+    padding:10px 16px;
+
+    font-weight:bold;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+}

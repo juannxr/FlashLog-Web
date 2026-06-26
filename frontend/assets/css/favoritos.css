@@ -1,0 +1,72 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#efefef;
+}
+
+
+
+.logo{
+    width:70px;
+}
+
+.titulo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    padding:20px;
+}
+
+.titulo span{
+    font-size:35px;
+}
+
+.titulo h1{
+    background:#ddd;
+    padding:5px 20px;
+    font-weight:normal;
+}
+
+.produto{
+    width:95%;
+    margin:20px auto;
+
+    background:#ddd;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:20px 30px;
+
+    border-radius:10px;
+}
+
+.produto img{
+    width:100px;
+}
+
+.produto p{
+    font-size:28px;
+}
+
+.produto h3{
+    font-size:28px;
+    font-weight:normal;
+}
+
+.coracao{
+    font-size:50px;
+}
+
+.voltar{
+    width:140px;
+    height:140px;
+    object-fit:contain;
+}

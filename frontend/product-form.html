@@ -1,0 +1,84 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+
+      <title>Flash Log - Produtos</title>
+   
+  </head>
+  <body>
+    <header>
+      <div class="logo-area">
+ <a href="products.html">
+        <img src="./assets/img/seta.png" alt="Voltar" class="voltar">
+    </a>
+      </div>
+
+      <nav>
+        <a href="favoritos.html" href="#">Favoritos</a>
+        <a href="perfil.html" href="#">Perfil</a>
+      </nav>
+      </header>
+  
+      <link rel="stylesheet" href="assets/css/header.css" />
+    <link rel="stylesheet" href="assets/css/add.css" />
+    <link rel="stylesheet" href="assets/css/product-form.css" />
+  </head>
+
+ 
+
+    <div class="container">
+      <div class="card">
+        <h2>Produto</h2>
+
+        <input class="input" id="nome" placeholder="Nome" />
+
+        <textarea
+          class="input"
+          id="descricao"
+          placeholder="Descrição"
+        ></textarea>
+
+        <select class="input" id="categoria">
+          <option value="">Selecione uma categoria</option>
+
+          <option value="Eletrônicos">Eletrônicos</option>
+
+          <option value="Informática">Informática</option>
+
+          <option value="Roupas">Roupas</option>
+
+          <option value="Livros">Livros</option>
+
+          <option value="Jogos">Jogos</option>
+
+          <option value="Celulares">Celulares</option>
+
+          <option value="Esporte">Esporte</option>
+        </select>
+
+        <input class="input" id="preco" placeholder="Preço" />
+
+        <input class="input" id="quantidade" placeholder="Quantidade" />
+
+        <label>Imagem do Produto</label>
+
+        <input class="input" type="file" id="imagem" accept="image/*" />
+
+        <img
+          id="preview"
+          style="
+            width: 200px;
+            margin-top: 10px;
+            display: none;
+            border-radius: 8px;
+          "
+        />
+
+        <button class="btn" onclick="saveProduct()">Salvar Produto</button>
+      </div>
+    </div>
+
+    <script src="assets/js/products.js"></script>
+  </body>
+</html>
